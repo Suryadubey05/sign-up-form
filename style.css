@@ -1,0 +1,78 @@
+body {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background-color: black;
+  color: white;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", "Lucida Grande",
+    "Lucida Sans", Arial, sans-serif;
+}
+#main {
+  padding: 70px 0px 40px 240px;
+}
+
+.form {
+  font-size: 70px;
+  width: 90%;
+  display: flex;
+  flex-direction: column;
+}
+.form_input {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+}
+.form_input input {
+  font-size: 15px;
+  line-height: 40px;
+  background-color: black;
+  color: white;
+  border: none;
+  border-bottom: 1px solid #f8f1f1;
+}
+.form_input input::placeholder {
+  color: white;
+}
+
+#main h1 {
+  font-size: 50px;
+}
+
+.radio {
+  font-size: 20px;
+  padding-top: 40px;
+  display: flex;
+  justify-content: start;
+  align-items: center;
+  margin-bottom: 20px;
+  gap: 20px;
+}
+#checkbox {
+  display: flex;
+  justify-content: start;
+  gap: 10px;
+}
+
+#checkbox input {
+  width: 20px;
+  background-color: black;
+}
+#checkbox h1 {
+  font-size: 20px;
+  font-weight: 200;
+}
+.btn{
+    margin-top: 20px;
+    width: 150px;
+    padding: 7px 40px;
+    cursor: pointer;
+}
+
+@media screen and (max-width: 500px){
+  #main{
+    padding: 20px;
+    margin: 0;
+    display: flex;
+    flex-direction: column;
+  }
+}
